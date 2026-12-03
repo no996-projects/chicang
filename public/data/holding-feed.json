@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T13:31:58.999Z",
+  "generatedAt": "2026-12-03T22:12:20.974Z",
   "site": {
     "name": "chicang",
     "tagline": "重要资金公开披露雷达",
@@ -9,7 +9,7 @@
     "us": {
       "label": "美股",
       "profileCount": 3,
-      "eventCount": 104
+      "eventCount": 105
     },
     "cn": {
       "label": "A 股",
@@ -19,10 +19,10 @@
   },
   "stats": {
     "investorCount": 11,
-    "eventCount": 167,
+    "eventCount": 168,
     "arkTradeCount": 100,
     "secManagerCount": 0,
-    "congressTradeCount": 4,
+    "congressTradeCount": 5,
     "form4TradeCount": 0,
     "regionalWatchlistCount": 8,
     "regionalTradeCount": 63,
@@ -856,11 +856,44 @@
       "cadence": "披露后更新",
       "latestFiling": {
         "form": "PTR",
-        "reportDate": "2026-11-06",
-        "filingDate": "2026-12-01"
+        "reportDate": "2026-11-23",
+        "filingDate": "2026-12-02"
       },
-      "positionCount": 4,
+      "positionCount": 5,
       "changes": [
+        {
+          "id": "congress-2026-12-02-2026-11-23-debbie-dingell-KO-Sell",
+          "market": "us",
+          "investorId": "us_congress",
+          "investorName": "Debbie Dingell",
+          "vehicleName": "US Congress PTR",
+          "sourceTier": "L1",
+          "disclosureType": "STOCK Act PTR",
+          "sourceLabel": "House Clerk PTR",
+          "indexSourceLabel": "CongressFlow third-party index",
+          "reportDate": "2026-11-23",
+          "previousReportDate": null,
+          "filingDate": "2026-12-02",
+          "evidenceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035601.pdf",
+          "security": {
+            "ticker": "KO",
+            "name": "KO",
+            "cusip": "",
+            "title": "Disclosed range"
+          },
+          "direction": "decrease",
+          "sharesBefore": null,
+          "sharesAfter": null,
+          "sharesDelta": null,
+          "marketValueBefore": null,
+          "marketValueAfter": null,
+          "marketValueDelta": -32500.5,
+          "disclosedAmountRange": "$15,001 - $50,000",
+          "significanceScore": 32500.5,
+          "confidence": "medium",
+          "staleDisclosure": false,
+          "narrative": "Debbie Dingell 通过 US Congress PTR 减持 KO / KO。交易日 2026-11-23。"
+        },
         {
           "id": "congress-2026-12-01-2026-11-06-william-r-keating-AMZN-Sell",
           "market": "us",
@@ -997,6 +1030,16 @@
       "topIncreases": [],
       "topDecreases": [
         {
+          "ticker": "KO",
+          "name": "KO",
+          "market": "us",
+          "direction": "decrease",
+          "value": -32500.5,
+          "valueCurrency": "USD",
+          "date": "2026-12-02",
+          "evidenceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035601.pdf"
+        },
+        {
           "ticker": "AMZN",
           "name": "AMZN",
           "market": "us",
@@ -1009,16 +1052,6 @@
         {
           "ticker": "ABBV",
           "name": "ABBV",
-          "market": "us",
-          "direction": "decrease",
-          "value": -32500.5,
-          "valueCurrency": "USD",
-          "date": "2026-12-01",
-          "evidenceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf"
-        },
-        {
-          "ticker": "GOOGL",
-          "name": "GOOGL",
           "market": "us",
           "direction": "decrease",
           "value": -32500.5,
@@ -4472,6 +4505,39 @@
       "confidence": "medium",
       "staleDisclosure": false,
       "narrative": "Cathie Wood 通过 ARKK / ARK Active ETFs 减持 ILMN / Illumina。交易日 2026-12-02。"
+    },
+    {
+      "id": "congress-2026-12-02-2026-11-23-debbie-dingell-KO-Sell",
+      "market": "us",
+      "investorId": "us_congress",
+      "investorName": "Debbie Dingell",
+      "vehicleName": "US Congress PTR",
+      "sourceTier": "L1",
+      "disclosureType": "STOCK Act PTR",
+      "sourceLabel": "House Clerk PTR",
+      "indexSourceLabel": "CongressFlow third-party index",
+      "reportDate": "2026-11-23",
+      "previousReportDate": null,
+      "filingDate": "2026-12-02",
+      "evidenceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035601.pdf",
+      "security": {
+        "ticker": "KO",
+        "name": "KO",
+        "cusip": "",
+        "title": "Disclosed range"
+      },
+      "direction": "decrease",
+      "sharesBefore": null,
+      "sharesAfter": null,
+      "sharesDelta": null,
+      "marketValueBefore": null,
+      "marketValueAfter": null,
+      "marketValueDelta": -32500.5,
+      "disclosedAmountRange": "$15,001 - $50,000",
+      "significanceScore": 32500.5,
+      "confidence": "medium",
+      "staleDisclosure": false,
+      "narrative": "Debbie Dingell 通过 US Congress PTR 减持 KO / KO。交易日 2026-11-23。"
     },
     {
       "id": "cathiesark-2026-12-02T00:00:00.000Z-ARKK-CRSP-Buy-597",
