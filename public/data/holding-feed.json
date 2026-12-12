@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T04:17:00.260Z",
+  "generatedAt": "2026-12-12T12:23:43.261Z",
   "site": {
     "name": "chicang",
     "tagline": "重要资金公开披露雷达",
@@ -282,7 +282,7 @@
           "name": "ARK Innovation ETF",
           "rowCount": 39,
           "asOfDate": "2026-12-11",
-          "lastModified": "Fri, 11 Dec 2026 07:05:40 GMT",
+          "lastModified": "Sat, 12 Dec 2026 07:05:13 GMT",
           "url": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv"
         },
         {
@@ -291,7 +291,7 @@
           "name": "ARK Autonomous Tech. & Robotics ETF",
           "rowCount": 36,
           "asOfDate": "2026-12-11",
-          "lastModified": "Fri, 11 Dec 2026 07:05:41 GMT",
+          "lastModified": "Sat, 12 Dec 2026 07:05:12 GMT",
           "url": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._%26_ROBOTICS_ETF_ARKQ_HOLDINGS.csv"
         },
         {
@@ -309,7 +309,7 @@
           "name": "ARK Genomic Revolution ETF",
           "rowCount": 34,
           "asOfDate": "2026-12-11",
-          "lastModified": "Fri, 11 Dec 2026 07:05:43 GMT",
+          "lastModified": "Sat, 12 Dec 2026 07:05:12 GMT",
           "url": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv"
         },
         {
