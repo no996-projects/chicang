@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T03:16:35.242Z",
+  "generatedAt": "2026-12-25T17:49:07.404Z",
   "site": {
     "name": "chicang",
     "tagline": "重要资金公开披露雷达",
@@ -280,7 +280,7 @@
           "name": "ARK Innovation ETF",
           "rowCount": 40,
           "asOfDate": "2026-12-24",
-          "lastModified": "Thu, 24 Dec 2026 07:05:50 GMT",
+          "lastModified": "Fri, 25 Dec 2026 07:05:09 GMT",
           "url": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv"
         },
         {
@@ -289,7 +289,7 @@
           "name": "ARK Autonomous Tech. & Robotics ETF",
           "rowCount": 36,
           "asOfDate": "2026-12-24",
-          "lastModified": "Thu, 24 Dec 2026 07:05:50 GMT",
+          "lastModified": "Fri, 25 Dec 2026 07:05:10 GMT",
           "url": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._%26_ROBOTICS_ETF_ARKQ_HOLDINGS.csv"
         },
         {
@@ -307,7 +307,7 @@
           "name": "ARK Genomic Revolution ETF",
           "rowCount": 34,
           "asOfDate": "2026-12-24",
-          "lastModified": "Thu, 24 Dec 2026 07:05:50 GMT",
+          "lastModified": "Fri, 25 Dec 2026 07:05:10 GMT",
           "url": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv"
         },
         {
@@ -2262,11 +2262,11 @@
         }
       ],
       "returns": {
-        "oneYearPct": -8.373543623634768,
-        "threeYearPct": 25.926099575224207,
+        "oneYearPct": -8.539529518706292,
+        "threeYearPct": 25.86561309352578,
         "sourceLabel": "A股前十大股东 Top持仓价格代理 · 覆盖 100%",
         "sourceUrl": "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ002415",
-        "asOf": "2026-12-25",
+        "asOf": "2026-12-24",
         "isProxy": true,
         "proxyDisclosure": "按当前公开 Top 持仓价格估算，不代表管理人真实组合净值或产品收益"
       }
@@ -3025,11 +3025,11 @@
         }
       ],
       "returns": {
-        "oneYearPct": -11.340730982423096,
-        "threeYearPct": 58.39986578057276,
+        "oneYearPct": -10.893394031164762,
+        "threeYearPct": 59.31384271502215,
         "sourceLabel": "A股前十大股东 Top持仓价格代理 · 覆盖 100%",
         "sourceUrl": "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ002594",
-        "asOf": "2026-12-25",
+        "asOf": "2026-12-24",
         "isProxy": true,
         "proxyDisclosure": "按当前公开 Top 持仓价格估算，不代表管理人真实组合净值或产品收益"
       }
@@ -3152,11 +3152,11 @@
       "topIncreases": [],
       "topDecreases": [],
       "returns": {
-        "oneYearPct": 17.35631833478899,
-        "threeYearPct": 84.52906190968021,
+        "oneYearPct": 15.595320933764663,
+        "threeYearPct": 81.67539246795847,
         "sourceLabel": "A股前十大股东 Top持仓价格代理 · 覆盖 100%",
         "sourceUrl": "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SH601939",
-        "asOf": "2026-12-25",
+        "asOf": "2026-12-24",
         "isProxy": true,
         "proxyDisclosure": "按当前公开 Top 持仓价格估算，不代表管理人真实组合净值或产品收益"
       }
@@ -3278,11 +3278,11 @@
       "topIncreases": [],
       "topDecreases": [],
       "returns": {
-        "oneYearPct": 17.56062156108334,
-        "threeYearPct": 67.36434861243823,
+        "oneYearPct": 16.08576670001669,
+        "threeYearPct": 65.23646694620487,
         "sourceLabel": "A股前十大股东 Top持仓价格代理 · 覆盖 100%",
         "sourceUrl": "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SH601988",
-        "asOf": "2026-12-25",
+        "asOf": "2026-12-24",
         "isProxy": true,
         "proxyDisclosure": "按当前公开 Top 持仓价格估算，不代表管理人真实组合净值或产品收益"
       }
@@ -3447,11 +3447,11 @@
         }
       ],
       "returns": {
-        "oneYearPct": -28.617203010044594,
-        "threeYearPct": 25.461159415325387,
+        "oneYearPct": -26.433753192109286,
+        "threeYearPct": 28.413350753408174,
         "sourceLabel": "A股前十大股东 Top持仓价格代理 · 覆盖 100%",
         "sourceUrl": "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SH688802",
-        "asOf": "2026-12-25",
+        "asOf": "2026-12-24",
         "isProxy": true,
         "proxyDisclosure": "按当前公开 Top 持仓价格估算，不代表管理人真实组合净值或产品收益"
       }
@@ -4148,11 +4148,11 @@
         }
       ],
       "returns": {
-        "oneYearPct": -12.09799748901328,
-        "threeYearPct": 65.27647643006772,
+        "oneYearPct": -12.120525168561663,
+        "threeYearPct": 65.75251228721066,
         "sourceLabel": "A股前十大股东 Top持仓价格代理 · 覆盖 100%",
         "sourceUrl": "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ300750",
-        "asOf": "2026-12-25",
+        "asOf": "2026-12-24",
         "isProxy": true,
         "proxyDisclosure": "按当前公开 Top 持仓价格估算，不代表管理人真实组合净值或产品收益"
       }
@@ -4879,11 +4879,11 @@
         }
       ],
       "returns": {
-        "oneYearPct": 13.389894696170263,
-        "threeYearPct": 90.81700612446616,
+        "oneYearPct": 12.752661167909237,
+        "threeYearPct": 90.96759207040657,
         "sourceLabel": "A股前十大股东 Top持仓价格代理 · 覆盖 100%",
         "sourceUrl": "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SH601328",
-        "asOf": "2026-12-25",
+        "asOf": "2026-12-24",
         "isProxy": true,
         "proxyDisclosure": "按当前公开 Top 持仓价格估算，不代表管理人真实组合净值或产品收益"
       }
@@ -4972,11 +4972,11 @@
         }
       ],
       "returns": {
-        "oneYearPct": -33.588514986695564,
-        "threeYearPct": -25.134846661111283,
+        "oneYearPct": -33.205740225134676,
+        "threeYearPct": -24.703347633303498,
         "sourceLabel": "A股前十大股东 Top持仓价格代理 · 覆盖 100%",
         "sourceUrl": "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ002153",
-        "asOf": "2026-12-25",
+        "asOf": "2026-12-24",
         "isProxy": true,
         "proxyDisclosure": "按当前公开 Top 持仓价格估算，不代表管理人真实组合净值或产品收益"
       }
@@ -11889,25 +11889,25 @@
   ],
   "cnMainFundInflow": [
     {
-      "ticker": "003006",
-      "name": "百亚股份",
+      "ticker": "688815",
+      "name": "N羲禾",
       "periodLabel": "近10日",
-      "latestPrice": 18.92,
-      "pctChange": -2.42,
-      "mainNetInflow": 2548219941,
-      "mainNetInflowPct": 32.28,
+      "latestPrice": 263.5,
+      "pctChange": 197.07,
+      "mainNetInflow": 2907664425,
+      "mainNetInflowPct": 52.86,
       "sourceLabel": "东方财富资金流向",
       "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
       "asOf": "2026-12-25"
     },
     {
-      "ticker": "688815",
-      "name": "N羲禾",
+      "ticker": "003006",
+      "name": "百亚股份",
       "periodLabel": "近10日",
-      "latestPrice": 277.58,
-      "pctChange": 212.94,
-      "mainNetInflow": 1955990114,
-      "mainNetInflowPct": 50.77,
+      "latestPrice": 18.53,
+      "pctChange": -4.44,
+      "mainNetInflow": 2589061103,
+      "mainNetInflowPct": 31.93,
       "sourceLabel": "东方财富资金流向",
       "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
       "asOf": "2026-12-25"
@@ -11916,10 +11916,10 @@
       "ticker": "688795",
       "name": "摩尔线程-U",
       "periodLabel": "近10日",
-      "latestPrice": 340.6,
-      "pctChange": -1.59,
-      "mainNetInflow": 1738323264,
-      "mainNetInflowPct": 4.23,
+      "latestPrice": 333,
+      "pctChange": -3.79,
+      "mainNetInflow": 1665069296,
+      "mainNetInflowPct": 3.93,
       "sourceLabel": "东方财富资金流向",
       "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
       "asOf": "2026-12-25"
@@ -11928,10 +11928,10 @@
       "ticker": "603119",
       "name": "浙江荣泰",
       "periodLabel": "近10日",
-      "latestPrice": 73.81,
-      "pctChange": 44.36,
-      "mainNetInflow": 1120853864,
-      "mainNetInflowPct": 5.6,
+      "latestPrice": 72.9,
+      "pctChange": 42.58,
+      "mainNetInflow": 1178607455,
+      "mainNetInflowPct": 5.72,
       "sourceLabel": "东方财富资金流向",
       "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
       "asOf": "2026-12-25"
@@ -11940,10 +11940,10 @@
       "ticker": "600588",
       "name": "用友网络",
       "periodLabel": "近10日",
-      "latestPrice": 9.85,
-      "pctChange": 18.25,
-      "mainNetInflow": 1102966874,
-      "mainNetInflowPct": 11.15,
+      "latestPrice": 9.82,
+      "pctChange": 17.89,
+      "mainNetInflow": 1130261712,
+      "mainNetInflowPct": 11.01,
       "sourceLabel": "东方财富资金流向",
       "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
       "asOf": "2026-12-25"
@@ -11952,10 +11952,10 @@
       "ticker": "300674",
       "name": "宇信科技",
       "periodLabel": "近10日",
-      "latestPrice": 23.04,
-      "pctChange": 46.1,
-      "mainNetInflow": 1025425140,
-      "mainNetInflowPct": 6.78,
+      "latestPrice": 21.85,
+      "pctChange": 38.55,
+      "mainNetInflow": 920591716,
+      "mainNetInflowPct": 5.71,
       "sourceLabel": "东方财富资金流向",
       "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
       "asOf": "2026-12-25"
@@ -11964,70 +11964,10 @@
       "ticker": "601100",
       "name": "恒立液压",
       "periodLabel": "近10日",
-      "latestPrice": 117.27,
-      "pctChange": 10.62,
-      "mainNetInflow": 1002371603,
-      "mainNetInflowPct": 7.13,
-      "sourceLabel": "东方财富资金流向",
-      "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
-      "asOf": "2026-12-25"
-    },
-    {
-      "ticker": "300017",
-      "name": "网宿科技",
-      "periodLabel": "近10日",
-      "latestPrice": 19.79,
-      "pctChange": 15.8,
-      "mainNetInflow": 862708197,
-      "mainNetInflowPct": 4.02,
-      "sourceLabel": "东方财富资金流向",
-      "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
-      "asOf": "2026-12-25"
-    },
-    {
-      "ticker": "003021",
-      "name": "兆威机电",
-      "periodLabel": "近10日",
-      "latestPrice": 109.05,
-      "pctChange": 19.39,
-      "mainNetInflow": 840274428,
-      "mainNetInflowPct": 4.58,
-      "sourceLabel": "东方财富资金流向",
-      "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
-      "asOf": "2026-12-25"
-    },
-    {
-      "ticker": "002212",
-      "name": "天融信",
-      "periodLabel": "近10日",
-      "latestPrice": 8.47,
-      "pctChange": 27.18,
-      "mainNetInflow": 766488717,
-      "mainNetInflowPct": 8.07,
-      "sourceLabel": "东方财富资金流向",
-      "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
-      "asOf": "2026-12-25"
-    },
-    {
-      "ticker": "603893",
-      "name": "瑞芯微",
-      "periodLabel": "近10日",
-      "latestPrice": 215.54,
-      "pctChange": 1.99,
-      "mainNetInflow": 734038736,
-      "mainNetInflowPct": 1.6,
-      "sourceLabel": "东方财富资金流向",
-      "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
-      "asOf": "2026-12-25"
-    },
-    {
-      "ticker": "605488",
-      "name": "福莱新材",
-      "periodLabel": "近10日",
-      "latestPrice": 48.47,
-      "pctChange": -0.96,
-      "mainNetInflow": 723330308,
-      "mainNetInflowPct": 3.66,
+      "latestPrice": 114.2,
+      "pctChange": 7.73,
+      "mainNetInflow": 900047388,
+      "mainNetInflowPct": 6.13,
       "sourceLabel": "东方财富资金流向",
       "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
       "asOf": "2026-12-25"
@@ -12038,20 +11978,32 @@
       "periodLabel": "近10日",
       "latestPrice": 17.41,
       "pctChange": 13.57,
-      "mainNetInflow": 681987751,
-      "mainNetInflowPct": 7.09,
+      "mainNetInflow": 804665735,
+      "mainNetInflowPct": 8.07,
       "sourceLabel": "东方财富资金流向",
       "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
       "asOf": "2026-12-25"
     },
     {
-      "ticker": "300115",
-      "name": "长盈精密",
+      "ticker": "003021",
+      "name": "兆威机电",
       "periodLabel": "近10日",
-      "latestPrice": 27.05,
-      "pctChange": 1.88,
-      "mainNetInflow": 661935913,
-      "mainNetInflowPct": 3.05,
+      "latestPrice": 107.33,
+      "pctChange": 17.51,
+      "mainNetInflow": 801781210,
+      "mainNetInflowPct": 4.27,
+      "sourceLabel": "东方财富资金流向",
+      "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
+      "asOf": "2026-12-25"
+    },
+    {
+      "ticker": "002212",
+      "name": "天融信",
+      "periodLabel": "近10日",
+      "latestPrice": 8.47,
+      "pctChange": 27.18,
+      "mainNetInflow": 801214855,
+      "mainNetInflowPct": 8.39,
       "sourceLabel": "东方财富资金流向",
       "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
       "asOf": "2026-12-25"
@@ -12060,10 +12012,34 @@
       "ticker": "688012",
       "name": "中微公司",
       "periodLabel": "近10日",
-      "latestPrice": 245.8,
-      "pctChange": -6.07,
-      "mainNetInflow": 605585443,
-      "mainNetInflowPct": 1.49,
+      "latestPrice": 244.33,
+      "pctChange": -6.63,
+      "mainNetInflow": 758228192,
+      "mainNetInflowPct": 1.77,
+      "sourceLabel": "东方财富资金流向",
+      "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
+      "asOf": "2026-12-25"
+    },
+    {
+      "ticker": "300017",
+      "name": "网宿科技",
+      "periodLabel": "近10日",
+      "latestPrice": 19.21,
+      "pctChange": 12.4,
+      "mainNetInflow": 715750981,
+      "mainNetInflowPct": 3.19,
+      "sourceLabel": "东方财富资金流向",
+      "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
+      "asOf": "2026-12-25"
+    },
+    {
+      "ticker": "002594",
+      "name": "比亚迪",
+      "periodLabel": "近10日",
+      "latestPrice": 74.7,
+      "pctChange": 1.83,
+      "mainNetInflow": 714348048,
+      "mainNetInflowPct": 3.59,
       "sourceLabel": "东方财富资金流向",
       "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
       "asOf": "2026-12-25"
@@ -12074,20 +12050,32 @@
       "periodLabel": "近10日",
       "latestPrice": 15.65,
       "pctChange": 10.21,
-      "mainNetInflow": 587906428,
-      "mainNetInflowPct": 8.02,
+      "mainNetInflow": 702261884,
+      "mainNetInflowPct": 9.38,
       "sourceLabel": "东方财富资金流向",
       "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
       "asOf": "2026-12-25"
     },
     {
-      "ticker": "002594",
-      "name": "比亚迪",
+      "ticker": "605488",
+      "name": "福莱新材",
       "periodLabel": "近10日",
-      "latestPrice": 74.08,
-      "pctChange": 0.98,
-      "mainNetInflow": 585935569,
-      "mainNetInflowPct": 3.11,
+      "latestPrice": 47.34,
+      "pctChange": -3.27,
+      "mainNetInflow": 691990956,
+      "mainNetInflowPct": 3.43,
+      "sourceLabel": "东方财富资金流向",
+      "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
+      "asOf": "2026-12-25"
+    },
+    {
+      "ticker": "300115",
+      "name": "长盈精密",
+      "periodLabel": "近10日",
+      "latestPrice": 26.48,
+      "pctChange": -0.26,
+      "mainNetInflow": 636859362,
+      "mainNetInflowPct": 2.86,
       "sourceLabel": "东方财富资金流向",
       "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
       "asOf": "2026-12-25"
@@ -12096,22 +12084,34 @@
       "ticker": "000837",
       "name": "秦川机床",
       "periodLabel": "近10日",
-      "latestPrice": 13.33,
-      "pctChange": 35.47,
-      "mainNetInflow": 579494424,
-      "mainNetInflowPct": 8.67,
+      "latestPrice": 13.29,
+      "pctChange": 35.06,
+      "mainNetInflow": 617187656,
+      "mainNetInflowPct": 8.59,
       "sourceLabel": "东方财富资金流向",
       "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
       "asOf": "2026-12-25"
     },
     {
-      "ticker": "301080",
-      "name": "百普赛斯",
+      "ticker": "002104",
+      "name": "恒宝股份",
       "periodLabel": "近10日",
-      "latestPrice": 92.36,
-      "pctChange": 32.09,
-      "mainNetInflow": 571248306,
-      "mainNetInflowPct": 5.38,
+      "latestPrice": 13.43,
+      "pctChange": 23.44,
+      "mainNetInflow": 599483203,
+      "mainNetInflowPct": 6.5,
+      "sourceLabel": "东方财富资金流向",
+      "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
+      "asOf": "2026-12-25"
+    },
+    {
+      "ticker": "603893",
+      "name": "瑞芯微",
+      "periodLabel": "近10日",
+      "latestPrice": 213.21,
+      "pctChange": 0.89,
+      "mainNetInflow": 593039744,
+      "mainNetInflowPct": 1.26,
       "sourceLabel": "东方财富资金流向",
       "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
       "asOf": "2026-12-25"
@@ -12120,10 +12120,10 @@
       "ticker": "002931",
       "name": "锋龙股份",
       "periodLabel": "近10日",
-      "latestPrice": 48.54,
-      "pctChange": 4.03,
-      "mainNetInflow": 552850814,
-      "mainNetInflowPct": 4.15,
+      "latestPrice": 47.71,
+      "pctChange": 2.25,
+      "mainNetInflow": 547807477,
+      "mainNetInflowPct": 4.02,
       "sourceLabel": "东方财富资金流向",
       "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
       "asOf": "2026-12-25"
