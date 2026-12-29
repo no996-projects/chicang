@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T21:32:30.454Z",
+  "generatedAt": "2026-12-29T04:47:39.944Z",
   "site": {
     "name": "chicang",
     "tagline": "重要资金公开披露雷达",
@@ -28,7 +28,7 @@
     "regionalTradeCount": 63,
     "sourceErrorCount": 14,
     "cnMainFundInflowCount": 20,
-    "latestEventDate": "2026-12-24"
+    "latestEventDate": "2026-12-28"
   },
   "profiles": [
     {
@@ -330,6 +330,42 @@
         }
       ],
       "changes": [
+        {
+          "id": "cathiesark-2026-12-28T00:00:00.000Z-ARKK-CRSP-Buy-7081",
+          "market": "us",
+          "investorId": "cathie_wood",
+          "investorName": "Cathie Wood",
+          "vehicleName": "ARKK / ARK Active ETFs",
+          "sourceTier": "L1-derived",
+          "disclosureType": "Cathie's Ark combined trades",
+          "sourceLabel": "Cathie's Ark third-party index",
+          "indexSourceLabel": "Cathie's Ark third-party index",
+          "reportDate": "2026-12-28",
+          "previousReportDate": null,
+          "filingDate": "2026-12-28",
+          "evidenceUrl": "https://cathiesark.com/ark-funds-combined/trades",
+          "security": {
+            "ticker": "CRSP",
+            "name": "CRISPR Therapeutics",
+            "cusip": "",
+            "title": ""
+          },
+          "direction": "increase",
+          "sharesBefore": null,
+          "sharesAfter": null,
+          "sharesDelta": 7081,
+          "marketValueBefore": null,
+          "marketValueAfter": null,
+          "marketValueDelta": 280549.212436676,
+          "weightPctDelta": 0,
+          "percentOfPosition": 0.2,
+          "isNewPosition": false,
+          "prettyDate": "Dec 28, 2026",
+          "significanceScore": 280549.212436676,
+          "confidence": "medium",
+          "staleDisclosure": false,
+          "narrative": "Cathie Wood 通过 ARKK / ARK Active ETFs 增持 CRSP / CRISPR Therapeutics。交易日 2026-12-28。"
+        },
         {
           "id": "cathiesark-2026-12-24T00:00:00.000Z-ARKK-TSLA-Sell-8760",
           "market": "us",
@@ -725,42 +761,6 @@
           "confidence": "medium",
           "staleDisclosure": false,
           "narrative": "Cathie Wood 通过 ARKX / ARK Active ETFs 减持 PLTR / Palantir Technologies。交易日 2026-12-22。"
-        },
-        {
-          "id": "cathiesark-2026-12-22T00:00:00.000Z-ARKX-ACHR-Buy-555626",
-          "market": "us",
-          "investorId": "cathie_wood",
-          "investorName": "Cathie Wood",
-          "vehicleName": "ARKX / ARK Active ETFs",
-          "sourceTier": "L1-derived",
-          "disclosureType": "Cathie's Ark combined trades",
-          "sourceLabel": "Cathie's Ark third-party index",
-          "indexSourceLabel": "Cathie's Ark third-party index",
-          "reportDate": "2026-12-22",
-          "previousReportDate": null,
-          "filingDate": "2026-12-22",
-          "evidenceUrl": "https://cathiesark.com/ark-funds-combined/trades",
-          "security": {
-            "ticker": "ACHR",
-            "name": "Archer Aviation",
-            "cusip": "",
-            "title": ""
-          },
-          "direction": "increase",
-          "sharesBefore": null,
-          "sharesAfter": null,
-          "sharesDelta": 555626,
-          "marketValueBefore": null,
-          "marketValueAfter": null,
-          "marketValueDelta": 1605759.198287487,
-          "weightPctDelta": 0.25,
-          "percentOfPosition": 9.57,
-          "isNewPosition": false,
-          "prettyDate": "Dec 22, 2026",
-          "significanceScore": 1605759.198287487,
-          "confidence": "medium",
-          "staleDisclosure": false,
-          "narrative": "Cathie Wood 通过 ARKX / ARK Active ETFs 增持 ACHR / Archer Aviation。交易日 2026-12-22。"
         }
       ],
       "topIncreases": [
@@ -828,9 +828,9 @@
         }
       ],
       "returns": {
-        "oneYearPct": -3.1367628607277287,
-        "threeYearPct": 47.41264082489977,
-        "asOf": "2026-12-24",
+        "oneYearPct": -3.3074672433532557,
+        "threeYearPct": 45.14034752721025,
+        "asOf": "2026-12-28",
         "sourceLabel": "ARKK ETF 市价代理，非 Cathie Wood 全部管理资产真实净值",
         "sourceUrl": "https://www.nasdaq.com/market-activity/etf/arkk/historical",
         "isProxy": true,
@@ -1784,11 +1784,11 @@
       "topIncreases": [],
       "topDecreases": [],
       "returns": {
-        "oneYearPct": 1.3983849961348576,
-        "threeYearPct": 89.5095547043659,
+        "oneYearPct": 1.4756255178174327,
+        "threeYearPct": 88.32162922475734,
         "sourceLabel": "13F Top持仓价格代理 · 覆盖 100%",
         "sourceUrl": "https://www.sec.gov/edgar/search/",
-        "asOf": "2026-12-24",
+        "asOf": "2026-12-28",
         "isProxy": true,
         "proxyDisclosure": "按当前公开 Top 持仓价格估算，不代表管理人真实组合净值或产品收益"
       }
@@ -2262,11 +2262,11 @@
         }
       ],
       "returns": {
-        "oneYearPct": -10.017243642739352,
-        "threeYearPct": 21.481620196082524,
+        "oneYearPct": -9.334468875775043,
+        "threeYearPct": 21.084770043088046,
         "sourceLabel": "A股前十大股东 Top持仓价格代理 · 覆盖 100%",
         "sourceUrl": "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ002415",
-        "asOf": "2026-12-28",
+        "asOf": "2026-12-29",
         "isProxy": true,
         "proxyDisclosure": "按当前公开 Top 持仓价格估算，不代表管理人真实组合净值或产品收益"
       }
@@ -3025,11 +3025,11 @@
         }
       ],
       "returns": {
-        "oneYearPct": -13.295875596829918,
-        "threeYearPct": 51.05007848691669,
+        "oneYearPct": -12.056550017365163,
+        "threeYearPct": 51.920940826147735,
         "sourceLabel": "A股前十大股东 Top持仓价格代理 · 覆盖 100%",
         "sourceUrl": "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ002594",
-        "asOf": "2026-12-28",
+        "asOf": "2026-12-29",
         "isProxy": true,
         "proxyDisclosure": "按当前公开 Top 持仓价格估算，不代表管理人真实组合净值或产品收益"
       }
@@ -3152,11 +3152,11 @@
       "topIncreases": [],
       "topDecreases": [],
       "returns": {
-        "oneYearPct": 17.78193498601936,
-        "threeYearPct": 84.09824602307786,
+        "oneYearPct": 15.902768344522055,
+        "threeYearPct": 83.85452697520272,
         "sourceLabel": "A股前十大股东 Top持仓价格代理 · 覆盖 100%",
         "sourceUrl": "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SH601939",
-        "asOf": "2026-12-28",
+        "asOf": "2026-12-29",
         "isProxy": true,
         "proxyDisclosure": "按当前公开 Top 持仓价格估算，不代表管理人真实组合净值或产品收益"
       }
@@ -3278,11 +3278,11 @@
       "topIncreases": [],
       "topDecreases": [],
       "returns": {
-        "oneYearPct": 17.773586944125917,
-        "threeYearPct": 66.94659205615969,
+        "oneYearPct": 16.114057783087933,
+        "threeYearPct": 66.36645744220824,
         "sourceLabel": "A股前十大股东 Top持仓价格代理 · 覆盖 100%",
         "sourceUrl": "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SH601988",
-        "asOf": "2026-12-28",
+        "asOf": "2026-12-29",
         "isProxy": true,
         "proxyDisclosure": "按当前公开 Top 持仓价格估算，不代表管理人真实组合净值或产品收益"
       }
@@ -3447,11 +3447,11 @@
         }
       ],
       "returns": {
-        "oneYearPct": -30.680718162004474,
-        "threeYearPct": 17.81343977425014,
+        "oneYearPct": -27.955567391101614,
+        "threeYearPct": 21.304092878797608,
         "sourceLabel": "A股前十大股东 Top持仓价格代理 · 覆盖 100%",
         "sourceUrl": "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SH688802",
-        "asOf": "2026-12-28",
+        "asOf": "2026-12-29",
         "isProxy": true,
         "proxyDisclosure": "按当前公开 Top 持仓价格估算，不代表管理人真实组合净值或产品收益"
       }
@@ -4148,11 +4148,11 @@
         }
       ],
       "returns": {
-        "oneYearPct": -12.030042336444177,
-        "threeYearPct": 59.819650031461904,
+        "oneYearPct": -11.056416508714758,
+        "threeYearPct": 61.08705584755257,
         "sourceLabel": "A股前十大股东 Top持仓价格代理 · 覆盖 100%",
         "sourceUrl": "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ300750",
-        "asOf": "2026-12-28",
+        "asOf": "2026-12-29",
         "isProxy": true,
         "proxyDisclosure": "按当前公开 Top 持仓价格估算，不代表管理人真实组合净值或产品收益"
       }
@@ -4879,11 +4879,11 @@
         }
       ],
       "returns": {
-        "oneYearPct": 12.87334749779293,
-        "threeYearPct": 87.48797081195839,
+        "oneYearPct": 11.492283471232916,
+        "threeYearPct": 88.01597499964129,
         "sourceLabel": "A股前十大股东 Top持仓价格代理 · 覆盖 100%",
         "sourceUrl": "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SH601328",
-        "asOf": "2026-12-28",
+        "asOf": "2026-12-29",
         "isProxy": true,
         "proxyDisclosure": "按当前公开 Top 持仓价格估算，不代表管理人真实组合净值或产品收益"
       }
@@ -4972,17 +4972,53 @@
         }
       ],
       "returns": {
-        "oneYearPct": -35.24355265625616,
-        "threeYearPct": -30.39013994730313,
+        "oneYearPct": -33.87716107449258,
+        "threeYearPct": -29.260779995946397,
         "sourceLabel": "A股前十大股东 Top持仓价格代理 · 覆盖 100%",
         "sourceUrl": "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ002153",
-        "asOf": "2026-12-28",
+        "asOf": "2026-12-29",
         "isProxy": true,
         "proxyDisclosure": "按当前公开 Top 持仓价格估算，不代表管理人真实组合净值或产品收益"
       }
     }
   ],
   "events": [
+    {
+      "id": "cathiesark-2026-12-28T00:00:00.000Z-ARKK-CRSP-Buy-7081",
+      "market": "us",
+      "investorId": "cathie_wood",
+      "investorName": "Cathie Wood",
+      "vehicleName": "ARKK / ARK Active ETFs",
+      "sourceTier": "L1-derived",
+      "disclosureType": "Cathie's Ark combined trades",
+      "sourceLabel": "Cathie's Ark third-party index",
+      "indexSourceLabel": "Cathie's Ark third-party index",
+      "reportDate": "2026-12-28",
+      "previousReportDate": null,
+      "filingDate": "2026-12-28",
+      "evidenceUrl": "https://cathiesark.com/ark-funds-combined/trades",
+      "security": {
+        "ticker": "CRSP",
+        "name": "CRISPR Therapeutics",
+        "cusip": "",
+        "title": ""
+      },
+      "direction": "increase",
+      "sharesBefore": null,
+      "sharesAfter": null,
+      "sharesDelta": 7081,
+      "marketValueBefore": null,
+      "marketValueAfter": null,
+      "marketValueDelta": 280549.212436676,
+      "weightPctDelta": 0,
+      "percentOfPosition": 0.2,
+      "isNewPosition": false,
+      "prettyDate": "Dec 28, 2026",
+      "significanceScore": 280549.212436676,
+      "confidence": "medium",
+      "staleDisclosure": false,
+      "narrative": "Cathie Wood 通过 ARKK / ARK Active ETFs 增持 CRSP / CRISPR Therapeutics。交易日 2026-12-28。"
+    },
     {
       "id": "cathiesark-2026-12-24T00:00:00.000Z-ARKK-TSLA-Sell-8760",
       "market": "us",
@@ -9511,42 +9547,6 @@
       "narrative": "Cathie Wood 通过 ARKW / ARK Active ETFs 减持 RBRK / Rubrik。交易日 2026-12-08。"
     },
     {
-      "id": "cathiesark-2026-12-08T00:00:00.000Z-ARKK-META-Sell-3982",
-      "market": "us",
-      "investorId": "cathie_wood",
-      "investorName": "Cathie Wood",
-      "vehicleName": "ARKK / ARK Active ETFs",
-      "sourceTier": "L1-derived",
-      "disclosureType": "Cathie's Ark combined trades",
-      "sourceLabel": "Cathie's Ark third-party index",
-      "indexSourceLabel": "Cathie's Ark third-party index",
-      "reportDate": "2026-12-08",
-      "previousReportDate": null,
-      "filingDate": "2026-12-08",
-      "evidenceUrl": "https://cathiesark.com/ark-funds-combined/trades",
-      "security": {
-        "ticker": "META",
-        "name": "Meta",
-        "cusip": "",
-        "title": ""
-      },
-      "direction": "decrease",
-      "sharesBefore": null,
-      "sharesAfter": null,
-      "sharesDelta": -3982,
-      "marketValueBefore": null,
-      "marketValueAfter": null,
-      "marketValueDelta": -2630588.8205566406,
-      "weightPctDelta": -0.05,
-      "percentOfPosition": 2.23,
-      "isNewPosition": false,
-      "prettyDate": "Dec 08, 2026",
-      "significanceScore": 2630588.8205566406,
-      "confidence": "medium",
-      "staleDisclosure": false,
-      "narrative": "Cathie Wood 通过 ARKK / ARK Active ETFs 减持 META / Meta。交易日 2026-12-08。"
-    },
-    {
       "id": "cathiesark-2026-12-08T00:00:00.000Z-ARKK-NET-Sell-6996",
       "market": "us",
       "investorId": "cathie_wood",
@@ -11892,241 +11892,241 @@
       "ticker": "688815",
       "name": "C羲禾",
       "periodLabel": "近10日",
-      "latestPrice": 289,
-      "pctChange": 225.82,
-      "mainNetInflow": 2894461145,
-      "mainNetInflowPct": 32.33,
+      "latestPrice": 295.9,
+      "pctChange": 233.6,
+      "mainNetInflow": 2893809193,
+      "mainNetInflowPct": 27.03,
       "sourceLabel": "东方财富资金流向",
       "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
-      "asOf": "2026-12-28"
+      "asOf": "2026-12-29"
     },
     {
       "ticker": "003006",
       "name": "百亚股份",
       "periodLabel": "近10日",
-      "latestPrice": 20.14,
-      "pctChange": 6.73,
-      "mainNetInflow": 2608622062,
-      "mainNetInflowPct": 31.35,
+      "latestPrice": 18.24,
+      "pctChange": -8.39,
+      "mainNetInflow": 2533191833,
+      "mainNetInflowPct": 30.9,
       "sourceLabel": "东方财富资金流向",
       "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
-      "asOf": "2026-12-28"
+      "asOf": "2026-12-29"
     },
     {
       "ticker": "688795",
       "name": "摩尔线程-U",
       "periodLabel": "近10日",
-      "latestPrice": 320.11,
-      "pctChange": -0.83,
-      "mainNetInflow": 1743962512,
-      "mainNetInflowPct": 4.29,
+      "latestPrice": 352.77,
+      "pctChange": 7.6,
+      "mainNetInflow": 1724941904,
+      "mainNetInflowPct": 4.32,
       "sourceLabel": "东方财富资金流向",
       "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
-      "asOf": "2026-12-28"
-    },
-    {
-      "ticker": "600588",
-      "name": "用友网络",
-      "periodLabel": "近10日",
-      "latestPrice": 9.71,
-      "pctChange": 18.27,
-      "mainNetInflow": 1181510851,
-      "mainNetInflowPct": 10.97,
-      "sourceLabel": "东方财富资金流向",
-      "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
-      "asOf": "2026-12-28"
+      "asOf": "2026-12-29"
     },
     {
       "ticker": "002212",
       "name": "天融信",
       "periodLabel": "近10日",
-      "latestPrice": 9.32,
-      "pctChange": 41.64,
-      "mainNetInflow": 1077862636,
-      "mainNetInflowPct": 9.46,
+      "latestPrice": 10.25,
+      "pctChange": 61.67,
+      "mainNetInflow": 1178658462,
+      "mainNetInflowPct": 8.9,
       "sourceLabel": "东方财富资金流向",
       "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
-      "asOf": "2026-12-28"
+      "asOf": "2026-12-29"
     },
     {
-      "ticker": "000837",
-      "name": "秦川机床",
+      "ticker": "600588",
+      "name": "用友网络",
       "periodLabel": "近10日",
-      "latestPrice": 14.62,
-      "pctChange": 45.04,
-      "mainNetInflow": 907567028,
-      "mainNetInflowPct": 9.43,
+      "latestPrice": 9.6,
+      "pctChange": 16.22,
+      "mainNetInflow": 1070760374,
+      "mainNetInflowPct": 10.09,
       "sourceLabel": "东方财富资金流向",
       "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
-      "asOf": "2026-12-28"
+      "asOf": "2026-12-29"
     },
     {
-      "ticker": "601100",
-      "name": "恒立液压",
+      "ticker": "002439",
+      "name": "启明星辰",
       "periodLabel": "近10日",
-      "latestPrice": 112.83,
-      "pctChange": 7.27,
-      "mainNetInflow": 854317147,
-      "mainNetInflowPct": 5.75,
+      "latestPrice": 19.36,
+      "pctChange": 33.43,
+      "mainNetInflow": 1063568279,
+      "mainNetInflowPct": 7.37,
       "sourceLabel": "东方财富资金流向",
       "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
-      "asOf": "2026-12-28"
-    },
-    {
-      "ticker": "300017",
-      "name": "网宿科技",
-      "periodLabel": "近10日",
-      "latestPrice": 19.45,
-      "pctChange": 18.45,
-      "mainNetInflow": 838117535,
-      "mainNetInflowPct": 3.42,
-      "sourceLabel": "东方财富资金流向",
-      "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
-      "asOf": "2026-12-28"
-    },
-    {
-      "ticker": "600392",
-      "name": "盛和资源",
-      "periodLabel": "近10日",
-      "latestPrice": 16.34,
-      "pctChange": 15.97,
-      "mainNetInflow": 713269940,
-      "mainNetInflowPct": 7,
-      "sourceLabel": "东方财富资金流向",
-      "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
-      "asOf": "2026-12-28"
-    },
-    {
-      "ticker": "603119",
-      "name": "浙江荣泰",
-      "periodLabel": "近10日",
-      "latestPrice": 68.84,
-      "pctChange": 22.4,
-      "mainNetInflow": 646358339,
-      "mainNetInflowPct": 3.18,
-      "sourceLabel": "东方财富资金流向",
-      "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
-      "asOf": "2026-12-28"
+      "asOf": "2026-12-29"
     },
     {
       "ticker": "601360",
       "name": "三六零",
       "periodLabel": "近10日",
-      "latestPrice": 9.41,
-      "pctChange": 15.18,
-      "mainNetInflow": 639545723,
-      "mainNetInflowPct": 3.29,
+      "latestPrice": 10.05,
+      "pctChange": 25,
+      "mainNetInflow": 1041312955,
+      "mainNetInflowPct": 4.67,
       "sourceLabel": "东方财富资金流向",
       "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
-      "asOf": "2026-12-28"
+      "asOf": "2026-12-29"
     },
     {
-      "ticker": "300674",
-      "name": "宇信科技",
+      "ticker": "000066",
+      "name": "中国长城",
       "periodLabel": "近10日",
-      "latestPrice": 20.59,
-      "pctChange": 23.81,
-      "mainNetInflow": 603578795,
-      "mainNetInflowPct": 3.38,
+      "latestPrice": 13.32,
+      "pctChange": 1.29,
+      "mainNetInflow": 872175363,
+      "mainNetInflowPct": 3.24,
       "sourceLabel": "东方财富资金流向",
       "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
-      "asOf": "2026-12-28"
+      "asOf": "2026-12-29"
     },
     {
-      "ticker": "003021",
-      "name": "兆威机电",
+      "ticker": "002491",
+      "name": "通鼎互联",
       "periodLabel": "近10日",
-      "latestPrice": 103,
-      "pctChange": 13.44,
-      "mainNetInflow": 578493634,
-      "mainNetInflowPct": 3.09,
+      "latestPrice": 13.54,
+      "pctChange": 3.52,
+      "mainNetInflow": 859866240,
+      "mainNetInflowPct": 8.42,
       "sourceLabel": "东方财富资金流向",
       "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
-      "asOf": "2026-12-28"
+      "asOf": "2026-12-29"
     },
     {
-      "ticker": "002045",
-      "name": "国光电器",
+      "ticker": "601100",
+      "name": "恒立液压",
       "periodLabel": "近10日",
-      "latestPrice": 12.83,
-      "pctChange": 30.39,
-      "mainNetInflow": 577787974,
-      "mainNetInflowPct": 3.41,
+      "latestPrice": 115.34,
+      "pctChange": 7.57,
+      "mainNetInflow": 825335118,
+      "mainNetInflowPct": 5.76,
       "sourceLabel": "东方财富资金流向",
       "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
-      "asOf": "2026-12-28"
+      "asOf": "2026-12-29"
     },
     {
-      "ticker": "605488",
-      "name": "福莱新材",
+      "ticker": "300017",
+      "name": "网宿科技",
       "periodLabel": "近10日",
-      "latestPrice": 47.21,
-      "pctChange": -6.18,
-      "mainNetInflow": 557209351,
-      "mainNetInflowPct": 2.86,
+      "latestPrice": 20.29,
+      "pctChange": 20.85,
+      "mainNetInflow": 785668269,
+      "mainNetInflowPct": 3.08,
       "sourceLabel": "东方财富资金流向",
       "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
-      "asOf": "2026-12-28"
+      "asOf": "2026-12-29"
     },
     {
-      "ticker": "301080",
-      "name": "百普赛斯",
+      "ticker": "002197",
+      "name": "证通电子",
       "periodLabel": "近10日",
-      "latestPrice": 88.27,
-      "pctChange": 26.12,
-      "mainNetInflow": 523526074,
-      "mainNetInflowPct": 4.54,
+      "latestPrice": 8.58,
+      "pctChange": -0.58,
+      "mainNetInflow": 782497693,
+      "mainNetInflowPct": 5.34,
       "sourceLabel": "东方财富资金流向",
       "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
-      "asOf": "2026-12-28"
+      "asOf": "2026-12-29"
     },
     {
-      "ticker": "002371",
-      "name": "北方华创",
+      "ticker": "000837",
+      "name": "秦川机床",
       "periodLabel": "近10日",
-      "latestPrice": 495.3,
-      "pctChange": -4.2,
-      "mainNetInflow": 515972064,
-      "mainNetInflowPct": 1.04,
+      "latestPrice": 16.08,
+      "pctChange": 57.65,
+      "mainNetInflow": 768515984,
+      "mainNetInflowPct": 6.16,
       "sourceLabel": "东方财富资金流向",
       "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
-      "asOf": "2026-12-28"
-    },
-    {
-      "ticker": "603690",
-      "name": "至纯科技",
-      "periodLabel": "近10日",
-      "latestPrice": 18.9,
-      "pctChange": 3.28,
-      "mainNetInflow": 515179041,
-      "mainNetInflowPct": 5.68,
-      "sourceLabel": "东方财富资金流向",
-      "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
-      "asOf": "2026-12-28"
-    },
-    {
-      "ticker": "603893",
-      "name": "瑞芯微",
-      "periodLabel": "近10日",
-      "latestPrice": 213.18,
-      "pctChange": -0.09,
-      "mainNetInflow": 506150448,
-      "mainNetInflowPct": 1.07,
-      "sourceLabel": "东方财富资金流向",
-      "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
-      "asOf": "2026-12-28"
+      "asOf": "2026-12-29"
     },
     {
       "ticker": "000555",
       "name": "神州信息",
       "periodLabel": "近10日",
-      "latestPrice": 14.14,
-      "pctChange": -5.73,
-      "mainNetInflow": 502208674,
-      "mainNetInflowPct": 2.08,
+      "latestPrice": 14.57,
+      "pctChange": 4.44,
+      "mainNetInflow": 677203634,
+      "mainNetInflowPct": 2.95,
       "sourceLabel": "东方财富资金流向",
       "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
-      "asOf": "2026-12-28"
+      "asOf": "2026-12-29"
+    },
+    {
+      "ticker": "300674",
+      "name": "宇信科技",
+      "periodLabel": "近10日",
+      "latestPrice": 21.57,
+      "pctChange": 38.45,
+      "mainNetInflow": 640718416,
+      "mainNetInflowPct": 3.31,
+      "sourceLabel": "东方财富资金流向",
+      "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
+      "asOf": "2026-12-29"
+    },
+    {
+      "ticker": "600392",
+      "name": "盛和资源",
+      "periodLabel": "近10日",
+      "latestPrice": 15.86,
+      "pctChange": 10.6,
+      "mainNetInflow": 625363287,
+      "mainNetInflowPct": 5.63,
+      "sourceLabel": "东方财富资金流向",
+      "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
+      "asOf": "2026-12-29"
+    },
+    {
+      "ticker": "300369",
+      "name": "绿盟科技",
+      "periodLabel": "近10日",
+      "latestPrice": 18,
+      "pctChange": 38.46,
+      "mainNetInflow": 615573329,
+      "mainNetInflowPct": 3.22,
+      "sourceLabel": "东方财富资金流向",
+      "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
+      "asOf": "2026-12-29"
+    },
+    {
+      "ticker": "301080",
+      "name": "百普赛斯",
+      "periodLabel": "近10日",
+      "latestPrice": 92.86,
+      "pctChange": 30.24,
+      "mainNetInflow": 605835665,
+      "mainNetInflowPct": 5.09,
+      "sourceLabel": "东方财富资金流向",
+      "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
+      "asOf": "2026-12-29"
+    },
+    {
+      "ticker": "688008",
+      "name": "澜起科技",
+      "periodLabel": "近10日",
+      "latestPrice": 137.84,
+      "pctChange": -1.75,
+      "mainNetInflow": 552698866,
+      "mainNetInflowPct": 1.87,
+      "sourceLabel": "东方财富资金流向",
+      "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
+      "asOf": "2026-12-29"
+    },
+    {
+      "ticker": "002396",
+      "name": "星网锐捷",
+      "periodLabel": "近10日",
+      "latestPrice": 26.29,
+      "pctChange": 10.69,
+      "mainNetInflow": 551916761,
+      "mainNetInflowPct": 4.08,
+      "sourceLabel": "东方财富资金流向",
+      "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
+      "asOf": "2026-12-29"
     }
   ],
   "arkHoldings": [
