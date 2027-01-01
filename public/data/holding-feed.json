@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T03:54:27.208Z",
+  "generatedAt": "2027-01-01T18:53:46.772Z",
   "site": {
     "name": "chicang",
     "tagline": "重要资金公开披露雷达",
@@ -26,8 +26,8 @@
     "form4TradeCount": 0,
     "regionalWatchlistCount": 8,
     "regionalTradeCount": 63,
-    "sourceErrorCount": 14,
-    "cnMainFundInflowCount": 20,
+    "sourceErrorCount": 15,
+    "cnMainFundInflowCount": 0,
     "latestEventDate": "2026-12-31"
   },
   "profiles": [
@@ -11920,248 +11920,7 @@
       "narrative": "景林资产 通过 上海景林资产管理有限公司-景林丰收3号私募基金 减持 002153 / 石基信息。报告期 2026-06-30，披露日 2026-08-26。"
     }
   ],
-  "cnMainFundInflow": [
-    {
-      "ticker": "688815",
-      "name": "C羲禾",
-      "periodLabel": "近10日",
-      "latestPrice": 274.3,
-      "pctChange": 209.24,
-      "mainNetInflow": 2884935369,
-      "mainNetInflowPct": 19.67,
-      "sourceLabel": "东方财富资金流向",
-      "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
-      "asOf": "2026-12-31"
-    },
-    {
-      "ticker": "003006",
-      "name": "百亚股份",
-      "periodLabel": "近10日",
-      "latestPrice": 17.55,
-      "pctChange": -3.52,
-      "mainNetInflow": 2459745335,
-      "mainNetInflowPct": 29.36,
-      "sourceLabel": "东方财富资金流向",
-      "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
-      "asOf": "2026-12-31"
-    },
-    {
-      "ticker": "000938",
-      "name": "紫光股份",
-      "periodLabel": "近10日",
-      "latestPrice": 27.9,
-      "pctChange": 13.05,
-      "mainNetInflow": 2139089142,
-      "mainNetInflowPct": 8.9,
-      "sourceLabel": "东方财富资金流向",
-      "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
-      "asOf": "2026-12-31"
-    },
-    {
-      "ticker": "601360",
-      "name": "三六零",
-      "periodLabel": "近10日",
-      "latestPrice": 11.04,
-      "pctChange": 33.98,
-      "mainNetInflow": 2077883469,
-      "mainNetInflowPct": 6.9,
-      "sourceLabel": "东方财富资金流向",
-      "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
-      "asOf": "2026-12-31"
-    },
-    {
-      "ticker": "688795",
-      "name": "摩尔线程-U",
-      "periodLabel": "近10日",
-      "latestPrice": 348.15,
-      "pctChange": 9.18,
-      "mainNetInflow": 1876800880,
-      "mainNetInflowPct": 4.13,
-      "sourceLabel": "东方财富资金流向",
-      "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
-      "asOf": "2026-12-31"
-    },
-    {
-      "ticker": "300750",
-      "name": "宁德时代",
-      "periodLabel": "近10日",
-      "latestPrice": 214.77,
-      "pctChange": 3.89,
-      "mainNetInflow": 1782381008,
-      "mainNetInflowPct": 2.31,
-      "sourceLabel": "东方财富资金流向",
-      "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
-      "asOf": "2026-12-31"
-    },
-    {
-      "ticker": "600588",
-      "name": "用友网络",
-      "periodLabel": "近10日",
-      "latestPrice": 10.76,
-      "pctChange": 26.74,
-      "mainNetInflow": 1428648376,
-      "mainNetInflowPct": 12.25,
-      "sourceLabel": "东方财富资金流向",
-      "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
-      "asOf": "2026-12-31"
-    },
-    {
-      "ticker": "300017",
-      "name": "网宿科技",
-      "periodLabel": "近10日",
-      "latestPrice": 23.41,
-      "pctChange": 31.66,
-      "mainNetInflow": 1316143401,
-      "mainNetInflowPct": 4.22,
-      "sourceLabel": "东方财富资金流向",
-      "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
-      "asOf": "2026-12-31"
-    },
-    {
-      "ticker": "603993",
-      "name": "洛阳钼业",
-      "periodLabel": "近10日",
-      "latestPrice": 13.38,
-      "pctChange": 7.04,
-      "mainNetInflow": 1214677430,
-      "mainNetInflowPct": 6.71,
-      "sourceLabel": "东方财富资金流向",
-      "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
-      "asOf": "2026-12-31"
-    },
-    {
-      "ticker": "002439",
-      "name": "启明星辰",
-      "periodLabel": "近10日",
-      "latestPrice": 22.82,
-      "pctChange": 50.43,
-      "mainNetInflow": 1133160456,
-      "mainNetInflowPct": 4.46,
-      "sourceLabel": "东方财富资金流向",
-      "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
-      "asOf": "2026-12-31"
-    },
-    {
-      "ticker": "000066",
-      "name": "中国长城",
-      "periodLabel": "近10日",
-      "latestPrice": 13.86,
-      "pctChange": 7.94,
-      "mainNetInflow": 1005240394,
-      "mainNetInflowPct": 3.34,
-      "sourceLabel": "东方财富资金流向",
-      "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
-      "asOf": "2026-12-31"
-    },
-    {
-      "ticker": "600111",
-      "name": "北方稀土",
-      "periodLabel": "近10日",
-      "latestPrice": 36.47,
-      "pctChange": 9.92,
-      "mainNetInflow": 985240717,
-      "mainNetInflowPct": 4.01,
-      "sourceLabel": "东方财富资金流向",
-      "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
-      "asOf": "2026-12-31"
-    },
-    {
-      "ticker": "601899",
-      "name": "紫金矿业",
-      "periodLabel": "近10日",
-      "latestPrice": 27.05,
-      "pctChange": 7.13,
-      "mainNetInflow": 883400966,
-      "mainNetInflowPct": 2.08,
-      "sourceLabel": "东方财富资金流向",
-      "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
-      "asOf": "2026-12-31"
-    },
-    {
-      "ticker": "002212",
-      "name": "天融信",
-      "periodLabel": "近10日",
-      "latestPrice": 11.47,
-      "pctChange": 61.78,
-      "mainNetInflow": 859031213,
-      "mainNetInflowPct": 4.06,
-      "sourceLabel": "东方财富资金流向",
-      "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
-      "asOf": "2026-12-31"
-    },
-    {
-      "ticker": "003029",
-      "name": "吉大正元",
-      "periodLabel": "近10日",
-      "latestPrice": 31.42,
-      "pctChange": 42.49,
-      "mainNetInflow": 782678811,
-      "mainNetInflowPct": 9.64,
-      "sourceLabel": "东方财富资金流向",
-      "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
-      "asOf": "2026-12-31"
-    },
-    {
-      "ticker": "002491",
-      "name": "通鼎互联",
-      "periodLabel": "近10日",
-      "latestPrice": 13.51,
-      "pctChange": 3.6,
-      "mainNetInflow": 764129162,
-      "mainNetInflowPct": 5.64,
-      "sourceLabel": "东方财富资金流向",
-      "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
-      "asOf": "2026-12-31"
-    },
-    {
-      "ticker": "600392",
-      "name": "盛和资源",
-      "periodLabel": "近10日",
-      "latestPrice": 17.77,
-      "pctChange": 24.44,
-      "mainNetInflow": 730167755,
-      "mainNetInflowPct": 4.25,
-      "sourceLabel": "东方财富资金流向",
-      "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
-      "asOf": "2026-12-31"
-    },
-    {
-      "ticker": "300674",
-      "name": "宇信科技",
-      "periodLabel": "近10日",
-      "latestPrice": 24.4,
-      "pctChange": 48.69,
-      "mainNetInflow": 717082356,
-      "mainNetInflowPct": 2.72,
-      "sourceLabel": "东方财富资金流向",
-      "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
-      "asOf": "2026-12-31"
-    },
-    {
-      "ticker": "002371",
-      "name": "北方华创",
-      "periodLabel": "近10日",
-      "latestPrice": 518.6,
-      "pctChange": -5.27,
-      "mainNetInflow": 713467360,
-      "mainNetInflowPct": 1.69,
-      "sourceLabel": "东方财富资金流向",
-      "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
-      "asOf": "2026-12-31"
-    },
-    {
-      "ticker": "002197",
-      "name": "证通电子",
-      "periodLabel": "近10日",
-      "latestPrice": 8.64,
-      "pctChange": -4,
-      "mainNetInflow": 661578958,
-      "mainNetInflowPct": 4.83,
-      "sourceLabel": "东方财富资金流向",
-      "evidenceUrl": "https://data.eastmoney.com/zjlx/list.html?mkt=all",
-      "asOf": "2026-12-31"
-    }
-  ],
+  "cnMainFundInflow": [],
   "arkHoldings": [
     {
       "investorId": "cathie_wood",
@@ -15495,6 +15254,11 @@
     }
   ],
   "sourceErrors": [
+    {
+      "id": "cn_main_fund_flow",
+      "displayName": "A股主力资金净流入",
+      "error": "Failed to fetch https://push2.eastmoney.com/api/qt/clist/get?fid=f174&po=1&pz=50&pn=1&np=1&fltt=2&invt=2&ut=b2884a393a59ad64002292a3e90d46a5&fs=m%3A0%2Bt%3A6%2Bf%3A%212%2Cm%3A0%2Bt%3A13%2Bf%3A%212%2Cm%3A0%2Bt%3A80%2Bf%3A%212%2Cm%3A1%2Bt%3A2%2Bf%3A%212%2Cm%3A1%2Bt%3A23%2Bf%3A%212%2Cm%3A0%2Bt%3A7%2Bf%3A%212%2Cm%3A1%2Bt%3A3%2Bf%3A%212&fields=f12%2Cf14%2Cf2%2Cf160%2Cf174%2Cf175%2Cf176%2Cf177%2Cf178%2Cf179%2Cf180%2Cf181%2Cf182%2Cf183%2Cf260%2Cf261%2Cf124: 502 Bad Gateway"
+    },
     {
       "id": "berkshire_hathaway",
       "displayName": "Warren Buffett",
