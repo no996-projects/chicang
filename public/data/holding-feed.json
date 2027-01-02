@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T18:53:46.772Z",
+  "generatedAt": "2027-01-02T03:35:44.830Z",
   "site": {
     "name": "chicang",
     "tagline": "重要资金公开披露雷达",
@@ -828,8 +828,8 @@
         }
       ],
       "returns": {
-        "oneYearPct": -3.7051482059282477,
-        "threeYearPct": 46.673267326732656,
+        "oneYearPct": -5.414378751117366,
+        "threeYearPct": 52.65869744435282,
         "asOf": "2026-12-31",
         "sourceLabel": "ARKK ETF 市价代理，非 Cathie Wood 全部管理资产真实净值",
         "sourceUrl": "https://www.nasdaq.com/market-activity/etf/arkk/historical",
@@ -1784,8 +1784,8 @@
       "topIncreases": [],
       "topDecreases": [],
       "returns": {
-        "oneYearPct": 0.19488542516585744,
-        "threeYearPct": 87.51817426292784,
+        "oneYearPct": 1.4861350019215063,
+        "threeYearPct": 89.91712872633572,
         "sourceLabel": "13F Top持仓价格代理 · 覆盖 100%",
         "sourceUrl": "https://www.sec.gov/edgar/search/",
         "asOf": "2026-12-31",
@@ -2263,7 +2263,7 @@
       ],
       "returns": {
         "oneYearPct": -6.590979244611166,
-        "threeYearPct": 29.799792467719193,
+        "threeYearPct": 30.323937484192214,
         "sourceLabel": "A股前十大股东 Top持仓价格代理 · 覆盖 100%",
         "sourceUrl": "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ002415",
         "asOf": "2026-12-31",
@@ -3026,7 +3026,7 @@
       ],
       "returns": {
         "oneYearPct": -7.8281815735656854,
-        "threeYearPct": 62.265030862275964,
+        "threeYearPct": 64.09086310437425,
         "sourceLabel": "A股前十大股东 Top持仓价格代理 · 覆盖 100%",
         "sourceUrl": "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ002594",
         "asOf": "2026-12-31",
@@ -3153,7 +3153,7 @@
       "topDecreases": [],
       "returns": {
         "oneYearPct": 15.574593639757184,
-        "threeYearPct": 83.47536246524922,
+        "threeYearPct": 81.35443816834923,
         "sourceLabel": "A股前十大股东 Top持仓价格代理 · 覆盖 100%",
         "sourceUrl": "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SH601939",
         "asOf": "2026-12-31",
@@ -3279,7 +3279,7 @@
       "topDecreases": [],
       "returns": {
         "oneYearPct": 16.627211803105215,
-        "threeYearPct": 66.36498363415232,
+        "threeYearPct": 64.56047027537993,
         "sourceLabel": "A股前十大股东 Top持仓价格代理 · 覆盖 100%",
         "sourceUrl": "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SH601988",
         "asOf": "2026-12-31",
@@ -3448,7 +3448,7 @@
       ],
       "returns": {
         "oneYearPct": -25.166382936632754,
-        "threeYearPct": 20.79042843063083,
+        "threeYearPct": 25.104940962063637,
         "sourceLabel": "A股前十大股东 Top持仓价格代理 · 覆盖 100%",
         "sourceUrl": "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SH688802",
         "asOf": "2026-12-31",
@@ -4149,7 +4149,7 @@
       ],
       "returns": {
         "oneYearPct": -8.84861953809483,
-        "threeYearPct": 66.39589012064239,
+        "threeYearPct": 68.4770244153938,
         "sourceLabel": "A股前十大股东 Top持仓价格代理 · 覆盖 100%",
         "sourceUrl": "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ300750",
         "asOf": "2026-12-31",
@@ -4880,7 +4880,7 @@
       ],
       "returns": {
         "oneYearPct": 13.739751001705505,
-        "threeYearPct": 90.8453260460876,
+        "threeYearPct": 91.38901455621681,
         "sourceLabel": "A股前十大股东 Top持仓价格代理 · 覆盖 100%",
         "sourceUrl": "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SH601328",
         "asOf": "2026-12-31",
@@ -4973,7 +4973,7 @@
       ],
       "returns": {
         "oneYearPct": -32.77931430199757,
-        "threeYearPct": -23.04439555547446,
+        "threeYearPct": -23.368418844122633,
         "sourceLabel": "A股前十大股东 Top持仓价格代理 · 覆盖 100%",
         "sourceUrl": "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ002153",
         "asOf": "2026-12-31",
